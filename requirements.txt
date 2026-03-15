@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+apscheduler
+psutil
+chromadb
+pypdf
+python-docx
+win10toast
